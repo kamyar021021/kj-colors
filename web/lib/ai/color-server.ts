@@ -1,9 +1,8 @@
 import fs from "fs";
 import path from "path";
-import * as ort from "onnxruntime-web";
+import * as ort from "onnxruntime-node";
 import { getSession } from "./onnx";
 import { denormLabToHex, hexToLab, labToHex } from "./lab";
-import { normalizeHex } from "@/lib/color";
 
 function sampleNormal(): number {
   let u = 0, v = 0;
