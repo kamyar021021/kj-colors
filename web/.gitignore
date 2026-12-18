@@ -1,48 +1,42 @@
-# وابستگی‌ها
+cd D:\projects\irancolor
+
+@"
+# dependencies
 /node_modules
 /.pnp
 .pnp.js
 
-# خروجی‌های ساخت Next.js
+# next.js
 /.next/
 /out/
 
-# ساخت تولیدی
+# production
 /build
 
-# فایل‌های متغیر محیطی (مهم! کامیت نکنید)
+# env files
 .env
 .env*.local
 
-# Vercel
+# vercel
 .vercel
 
-# لاگ‌های اشکال‌زدایی
+# debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# فایل‌های سیستمی
+# system files
 .DS_Store
 *.pem
 
-# کش TypeScript
+# typescript
 *.tsbuildinfo
 next-env.d.ts
 
-# داده‌های خام و اسکریپت‌های seed
+# raw data
 *.parquet
 *.csv
 /colors.json
 /colors.slim.json
 /train/
-
-# مدل‌های سنگین (اگر روزی اضافه شد)
-*.onnx
-
-# وابستگی‌ها و build
-node_modules/
-.next/
-.vercel/
-.env
-.env*.local
+"@ | Set-Content -Encoding UTF8 web\.gitignore

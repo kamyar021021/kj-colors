@@ -1,6 +1,6 @@
 import path from "path";
 import fs from "fs";
-import * as ort from "onnxruntime-node";
+import * as ort from "onnxruntime-web";
 
 const cache = new Map<string, Promise<ort.InferenceSession | null>>();
 
